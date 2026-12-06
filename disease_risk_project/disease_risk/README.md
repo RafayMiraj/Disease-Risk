@@ -1,6 +1,8 @@
 # 🫀 Heart Disease Risk Prediction System
 End-to-end ML application (Devixo Solutions – AI/ML Internship, Task 04): data processing → 5 models → tuning → saved model → Streamlit app → deployment.
 
+**Live Demo:** https://disease-risk-7scxbhvjansfd4piu2u3xm.streamlit.app/
+
 ## Project structure
 ```
 app.py              Streamlit application (4 pages)
