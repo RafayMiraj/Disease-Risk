@@ -1,6 +1,0 @@
-feature,lower_bound,upper_bound,n_outliers
-age,28.5,80.5,0
-trestbps,90.0,170.0,9
-chol,115.375,370.375,5
-thalach,84.125,215.125,1
-oldpeak,-2.4000000000000004,4.0,5
