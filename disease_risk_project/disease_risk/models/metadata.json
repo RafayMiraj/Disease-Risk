@@ -1,0 +1,222 @@
+{
+  "best_model": "SVM (RBF)",
+  "best_params": {
+    "Logistic Regression": {
+      "search": "GridSearchCV",
+      "params": {
+        "C": 0.1,
+        "class_weight": null,
+        "penalty": "l2"
+      }
+    },
+    "K-Nearest Neighbors": {
+      "search": "GridSearchCV",
+      "params": {
+        "n_neighbors": 9,
+        "p": 1,
+        "weights": "uniform"
+      }
+    },
+    "SVM (RBF)": {
+      "search": "RandomizedSearchCV",
+      "params": {
+        "C": 0.049369486949604593,
+        "gamma": 0.014899847475658236,
+        "kernel": "linear"
+      }
+    },
+    "Random Forest": {
+      "search": "RandomizedSearchCV",
+      "params": {
+        "max_depth": 3,
+        "max_features": "log2",
+        "min_samples_leaf": 6,
+        "n_estimators": 485
+      }
+    },
+    "Gradient Boosting": {
+      "search": "RandomizedSearchCV",
+      "params": {
+        "learning_rate": 0.027392514012725373,
+        "max_depth": 1,
+        "n_estimators": 114,
+        "subsample": 0.6
+      }
+    }
+  },
+  "n_train": 241,
+  "n_test": 61,
+  "test_metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.8361,
+      "Precision": 0.875,
+      "Recall": 0.75,
+      "F1": 0.8077,
+      "ROC-AUC": 0.9232
+    },
+    "K-Nearest Neighbors": {
+      "Accuracy": 0.8361,
+      "Precision": 0.875,
+      "Recall": 0.75,
+      "F1": 0.8077,
+      "ROC-AUC": 0.9031
+    },
+    "SVM (RBF)": {
+      "Accuracy": 0.8033,
+      "Precision": 0.7857,
+      "Recall": 0.7857,
+      "F1": 0.7857,
+      "ROC-AUC": 0.9113
+    },
+    "Random Forest": {
+      "Accuracy": 0.8197,
+      "Precision": 0.8696,
+      "Recall": 0.7143,
+      "F1": 0.7843,
+      "ROC-AUC": 0.8994
+    },
+    "Gradient Boosting": {
+      "Accuracy": 0.8197,
+      "Precision": 0.84,
+      "Recall": 0.75,
+      "F1": 0.7925,
+      "ROC-AUC": 0.9031
+    }
+  },
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        30,
+        3
+      ],
+      [
+        7,
+        21
+      ]
+    ],
+    "K-Nearest Neighbors": [
+      [
+        30,
+        3
+      ],
+      [
+        7,
+        21
+      ]
+    ],
+    "SVM (RBF)": [
+      [
+        28,
+        5
+      ],
+      [
+        8,
+        20
+      ]
+    ],
+    "Random Forest": [
+      [
+        30,
+        3
+      ],
+      [
+        8,
+        20
+      ]
+    ],
+    "Gradient Boosting": [
+      [
+        29,
+        4
+      ],
+      [
+        7,
+        21
+      ]
+    ]
+  },
+  "feature_importance": {
+    "Logistic Regression": {
+      "age": 0.0013,
+      "trestbps": 0.0057,
+      "chol": 0.0045,
+      "thalach": 0.0168,
+      "oldpeak": 0.0295,
+      "sex": 0.0111,
+      "cp": 0.0344,
+      "fbs": -0.0008,
+      "restecg": 0.0034,
+      "exang": 0.0048,
+      "slope": -0.003,
+      "ca": 0.0545,
+      "thal": 0.006
+    },
+    "K-Nearest Neighbors": {
+      "age": -0.006,
+      "trestbps": 0.0158,
+      "chol": -0.0068,
+      "thalach": 0.0136,
+      "oldpeak": 0.0297,
+      "sex": 0.0209,
+      "cp": 0.0204,
+      "fbs": 0.009,
+      "restecg": -0.0067,
+      "exang": 0.013,
+      "slope": 0.0023,
+      "ca": 0.0406,
+      "thal": 0.0106
+    },
+    "SVM (RBF)": {
+      "age": 0.0046,
+      "trestbps": 0.0014,
+      "chol": 0.0038,
+      "thalach": 0.0144,
+      "oldpeak": 0.024,
+      "sex": 0.0143,
+      "cp": 0.0283,
+      "fbs": -0.0032,
+      "restecg": 0.0004,
+      "exang": 0.0078,
+      "slope": 0.0001,
+      "ca": 0.0637,
+      "thal": 0.0051
+    },
+    "Random Forest": {
+      "age": 0.0137,
+      "trestbps": 0.0055,
+      "chol": 0.0007,
+      "thalach": 0.0181,
+      "oldpeak": 0.0294,
+      "sex": 0.0093,
+      "cp": 0.0355,
+      "fbs": 0.0005,
+      "restecg": 0.0039,
+      "exang": 0.012,
+      "slope": -0.0001,
+      "ca": 0.0481,
+      "thal": 0.0315
+    },
+    "Gradient Boosting": {
+      "age": 0.0005,
+      "trestbps": 0.0,
+      "chol": 0.0006,
+      "thalach": 0.008,
+      "oldpeak": 0.015,
+      "sex": 0.0001,
+      "cp": 0.0542,
+      "fbs": 0.0,
+      "restecg": -0.0003,
+      "exang": 0.0042,
+      "slope": 0.0042,
+      "ca": 0.0864,
+      "thal": 0.0341
+    }
+  },
+  "feature_defaults": {
+    "age": 55.5,
+    "trestbps": 130.0,
+    "chol": 240.5,
+    "thalach": 152.5,
+    "oldpeak": 0.8
+  }
+}
